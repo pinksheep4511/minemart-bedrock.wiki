@@ -38,7 +38,21 @@ Gold can be earned from several gameplay systems.
 
 ## Mob Kills
 
-Players receive gold when killing mobs. The amount depends on the mob type, the amount of XP it drops, and addon settings.
+Players receive gold when killing mobs. The amount depends on the mob type and the amount of XP it drops.
+
+Server operators can control how much gold is earned from mobs with addon settings.
+
+## Fishing
+
+When fishing up an item, players can earn between 10 and 150,000 gold depending on the item caught.
+
+| Item Category | Gold Earned |
+|------|------|
+| Junk | 10 - 60 |
+| Fish | 100 - 600 |
+| Treasure | 1,000 - 150,000 |
+
+If the player collects a treasure item, there is a 1/31 chance to earn between 50,000 and 150,000 gold; otherwise, they will earn between 1,000 and 6,000.
 
 ## Cat Taming
 
