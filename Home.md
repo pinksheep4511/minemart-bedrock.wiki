@@ -1,5 +1,3 @@
-# 🏪 Minemart Bedrock
-
 Welcome to the official documentation for **Minemart Bedrock**.
 
 Minemart Bedrock is a modular economy framework for Minecraft Bedrock Edition.  
