@@ -59,7 +59,7 @@ Gold can be spent in multiple places across Minemart Bedrock.
 Players can purchase items from **server-run shops**.
 
 Example:
-Diamond Sword — 5,000 Gold
+Diamond Sword — 10,050 Gold
 
 ## Player Shops
 
