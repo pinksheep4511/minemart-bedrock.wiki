@@ -130,4 +130,4 @@ These settings allow servers to control their economy.
 - Server Shops
 - Gold
 - Paying Other Players
-- Banking
+- Banking System
