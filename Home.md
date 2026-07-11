@@ -74,11 +74,8 @@ Minemart Bedrock adds a fully integrated economy to your world:
 
 - [Getting Started](Getting-Started) — Installation, setup, basic concepts  
 - [User Guide](User-Guide) — Gold, banking, shops, auctions  
-- [Operator Guide](Operator-Guide) — NPCs, settings, diagnostics, tools  
-- [Developer Reference](Developer-Reference) — Internal modules, dynamic properties, events  
-- [FAQ](FAQ) — Common questions  
-- [Changelog](Changelog) — Version history  
-- [Roadmap](Roadmap) — Planned features  
+- [Operator Guide](Operator-Guide) — NPCs, settings, diagnostics, tools
+- [FAQ](FAQ) — Common questions
 
 ---
 
