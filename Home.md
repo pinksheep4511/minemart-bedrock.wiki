@@ -1,84 +1,103 @@
-Welcome to the official documentation for **Minemart Bedrock**.
+# Minemart Bedrock
 
-Minemart Bedrock is a modular economy framework for Minecraft Bedrock Edition.  
-It provides server owners with powerful financial systems, including shops, banking, auctions, and configurable NPC roles.
+A complete, modular economy system for Minecraft Bedrock featuring gold currency, banking, auctions, NPC shops, player shops, death penalties, playtime rewards, and more.
 
-# ✨ Core Features
+Minemart Bedrock is designed to be **server‑friendly**, **highly configurable**, and **safe for multiplayer**, with robust dynamic‑property storage, race‑condition protection, and operator tools.
 
-## 🏬 Server Shops
-- Configurable buy & sell offers
-- Operator-controlled pricing
-- Toggleable buying and selling
-- Persistent storage using dynamic properties
+---
 
-## 🛍️ Player Shops
-- Player-created stores
-- Item-based transactions
-- Integrated with the economy system
-- Optional restrictions and controls
+## Overview
 
-## 🏦 Banking System
-- Chequing accounts
-- Savings accounts
-- Deposit & withdrawal controls
-- Configurable account permissions
-- Designed for future expansion
+Minemart Bedrock adds a fully integrated economy to your world:
 
-## 🏷️ Auction System
-- Auction Master NPC
-- Item listings
-- Player bidding
-- Expiration handling
-- Admin moderation tools
+- Gold currency with pickups, mob drops, fishing rewards, cat tame bonuses, and death penalties.
+- Banking system with chequing & savings accounts, interest, cooldowns, and transaction history.
+- Auction House with bidding, anti‑snipe, fees, taxes, refunds, and item storage.
+- NPC‑based Server Shops with unlimited, limited, and dynamic stock.
+- Player Shops (buy & sell) with listing limits, taxes, creation costs, and item‑matching rules.
+- Operator tools for settings, NPC management, diagnostics, simulated players, and blacklist control.
+- Personal settings for actionbar display, chat feedback, confirmations, and menu behavior.
 
-## 🤖 Role-Based NPC System
+---
 
-All NPCs are based on a single entity type and converted into roles:
+## Key Features
 
-- Server Shop
-- Banker
-- Auction Master
+### Economy Core
+- Gold stored in dynamic properties  
+- Safe integer clamping  
+- Multiple gold sources  
+- Death penalties (PvP & non‑PvP)  
+- Playtime rewards  
 
-This allows clean architecture and easy expansion.
+### Banking
+- Chequing & savings accounts  
+- Interest system with configurable rate & interval  
+- Savings transaction limits & cooldowns  
+- Transaction history (last 10)  
 
-# ⚙️ Configuration
+### Auctions
+- Full auction lifecycle  
+- Bidding with tiered increments  
+- Anti‑snipe extension  
+- Creation fees & hourly runtime fees  
+- Taxes & refunds  
+- Item storage via structure entities  
 
-Minemart Bedrock supports:
+### NPC Shops
+- Server Shops (unlimited, limited, dynamic stock)  
+- Player Buy Shops  
+- Player Sell Shops  
+- Listing limits, taxes, creation costs  
+- Item component matching (durability, enchantments, books, potions)  
 
-- Feature toggles
-- Operator-only configuration menus
-- Dynamic property storage
-- Modular system checks (shop, bank, auction, pay)
+### Operator Tools
+- Summon NPCs  
+- Configure addon settings  
+- Manage market item blacklist  
+- Player account editing  
+- Simulated player management  
+- Diagnostics & storage usage  
 
-Each system can be independently enabled or restricted.
+---
 
-# 🔐 Economy Controls
+## Getting Started
 
-Server owners can:
+- Install the addon into your world  
+- Enable required experimental toggles  
+- Join the world to receive your menu item  
+- Use the menu to access banking, shops, auctions, and settings  
+- Operators can access the Operator Menu for advanced tools  
 
-- Disable specific features per NPC
-- Configure deposits and withdrawals
-- Control auction participation
-- Adjust economy permissions
-- Restrict access to certain systems
+---
 
-# 🧠 Design Philosophy
+## Documentation Sections
 
-Minemart Bedrock is designed to be:
+- [Getting Started](Getting-Started) — Installation, setup, basic concepts  
+- [User Guide](User-Guide) — Gold, banking, shops, auctions  
+- [Operator Guide](Operator-Guide) — NPCs, settings, diagnostics, tools  
+- [Developer Reference](Developer-Reference) — Internal modules, dynamic properties, events  
+- [FAQ](FAQ) — Common questions  
+- [Changelog](Changelog) — Version history  
+- [Roadmap](Roadmap) — Planned features  
 
-- Modular
-- Expandable
-- Role-based
-- Persistent
-- Operator-friendly
+---
 
-It is structured more like an economy framework than a simple addon.
+## About the Addon
 
-# 📖 Documentation Pages
+Minemart Bedrock is built with:
 
-- Server Shops
-- Banking System
-- Auction System
-- NPC Roles
-- Configuration
-- Developer Notes
+- Dynamic Properties for safe persistent storage  
+- Minecraft Server UI for all menus  
+- Modular JS files for each system  
+- Strong validation & error handling  
+- Multiplayer‑safe design  
+
+This wiki provides complete documentation for players, server operators, and developers.
+
+---
+
+## Credits
+
+Created by **pinksheep451**.  
+Designed for servers, realms, and long‑term worlds.
+
