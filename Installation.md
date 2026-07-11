@@ -1,72 +1,125 @@
-This guide explains how to install **Minemart Bedrock** in your Minecraft Bedrock world.
+# Installation
 
-# 📦 Requirements
+This page explains how to install **Minemart Bedrock** into your Minecraft world, including required toggles, setup steps, and verification checks to ensure the addon is working correctly.
 
-Before installing, make sure you have:
+---
+
+## Requirements
+
+Minemart Bedrock requires:
 
 - Minecraft Bedrock Edition
-- Experimental features enabled
+- A world with **Experiments enabled**
+- Permission to add behavior packs
+- Operator permissions (for server tools)
 
-# ⬇️ Step 1 — Download the Addon
+---
 
-Download the latest version of Minemart Bedrock from the repository.
+## 1. Download the Addon
 
-Then import the `.mcaddon` or `.mcpack` file into Minecraft.
+Download the latest `.mcaddon` or `.zip` release from:
 
-# 🌍 Step 2 — Add to Your World
+**https://github.com/pinksheep4511/minemart-bedrock/releases**
 
-1. Open Minecraft
-2. Click **Play**
-3. Select your world
-4. Click **Edit (✏️)**
+Import it into Minecraft by opening the file.
 
-# ⚙️ Step 3 — Enable the Pack
+---
 
-Inside your world settings:
+## 2. Add the Pack to Your World
 
-### Behavior Packs
-Add **Minemart Bedrock** to the **Active** section. Its resource pack should be automatically added when you activate it.
+1. Open **World Settings**
+2. Go to **Behavior Packs**
+3. Activate **Minemart Bedrock**
+4. Make sure it appears under *Active Packs*
 
-# 🧪 Step 4 — Enable Experiments
+---
 
-Scroll down to **Experiments** and enable Beta APIs. These are required for the economic systems to function.
+## 3. Enable Required Experiments
 
-# ▶️ Step 5 — Enter the World
+Minemart Bedrock uses dynamic properties, server UI, and advanced scripting features.  
+Enable the following toggles:
 
-Start the world.
+### Required Experiments
+- **Beta APIs**
 
-Minemart Bedrock will automatically initialize its systems.
+---
 
-Operators will be able to access configuration menus and create NPC roles.
+## 4. Start the World
 
-# ✅ Verifying Installation
+When you join the world:
 
-You will know Minemart Bedrock installed correctly if:
+- The addon initializes dynamic properties  
+- Your player receives the **Minemart Bedrock Menu** item
+- A message appears in chat with the prefix: <Minemart Bedrock>
 
-- NPC roles can be assigned
-- Economy systems appear in menus
-- Server shops and banking features are available
+This confirms the addon is running.
 
-# ⚠️ Troubleshooting
+If you do **not** see the prefix, check:
+- Experiments are enabled  
+- The pack is active  
+- No conflicting addons are installed  
 
-## Addon Not Working
+---
 
-Check that:
+## 5. Verify the Addon is Working
 
-- Beta APIs are enabled
-- The behavior pack is active
-- The world was restarted after installing
+### Check 1 — Menu Item
+You should receive a **gold ingot icon** item named: **Minemart Bedrock Menu**
 
-## Menus Not Appearing
+Right‑click / interact to open the main menu.
 
-Ensure you have **operator permissions** in the world.
+### Check 2 — Dynamic Properties
+The addon automatically creates:
 
-# 📖 Next Steps
+- `minemartbedrock` (boolean flag)
+- Gold storage properties
+- Personal settings properties
 
-After installing, learn how to use the systems:
+### Check 3 — Actionbar Gold Display
+If enabled, you will see Purse: 0 in your actionbar.
 
-- Server Shops
-- Player Shops
-- Banking System
-- Auction System
-- NPC Roles
+### Check 4 — Operator Menu
+If you are an operator, open the main menu and find "Operator menu" or run /give @s minemartbedrock:operator_menu and use it.
+
+This opens the Operator Menu.
+
+---
+
+## 6. Multiplayer Notes
+
+Minemart Bedrock is fully multiplayer‑safe:
+
+- All gold is stored in dynamic properties  
+- All menus use server‑side UI  
+- Auctions, shops, and banking are synchronized  
+- No client‑side scripts are used  
+
+For best results:
+
+- Avoid mixing multiple economy addons  
+- Ensure all players join with the same version  
+- Restart the world after updating the addon  
+
+---
+
+## 7. Updating the Addon
+
+When updating:
+
+1. Remove the old pack  
+2. Add the new version  
+3. Restart the world  
+4. Verify the menu item and prefix appear  
+
+Player gold, settings, and shop data are preserved automatically.
+
+---
+
+## Next Steps
+
+Continue to:
+
+- **[Getting Started](Getting-Started)** — basic concepts and first steps  
+- **[User Guide](User-Guide)** — gold, banking, shops, auctions  
+- **[Operator Guide](Operator-Guide)** — NPCs, settings, diagnostics  
+- **[Developer Reference](Developer-Reference)** — internal modules and APIs
